@@ -1,8 +1,30 @@
 # UDTelephone
 
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=aaBEIFi4cAw"><img src="https://img.youtube.com/vi/aaBEIFi4cAw/maxresdefault.jpg" alt="UDTelephone demo video" width="80%"></a>
+
+**[▶️ Watch the demo video](https://www.youtube.com/watch?v=aaBEIFi4cAw)** &nbsp;·&nbsp; **[🎮 Download UDTelephone v1.0.0](https://github.com/JoshMcGiff/UDTelephone/releases/tag/v1.0.0)**
+
+</div>
+
 A language-learning game built on the [UDGames](https://github.com/JoshMcGiff/UDGames) framework. Walk around a small
 town, talk to the people who live there and take on quests, in English or Irish. Everything you write, and everything
 the characters say, is checked for grammar with Universal Dependencies rule banks.
+
+## How it works
+
+A quest, step by step: the player is sent to ask one character something, writes the answer to another, and each sentence is checked for form (grammar) and meaning.
+
+<div align="center">
+  <img src="./readme_assets/udtelephone_comic.png" alt="A quest in UDTelephone, step by step" width="100%">
+</div>
+
+Under the hood, every line goes through [UDGames](https://github.com/JoshMcGiff/UDGames):
+
+<div align="center">
+  <img src="./readme_assets/udgames_framework.png" alt="The UDGames framework: language packs, the check pipeline, and how UDTelephone uses it" width="100%">
+</div>
 
 ## Running
 
