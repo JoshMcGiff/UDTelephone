@@ -42,3 +42,10 @@ Josh McGiff (TEIC, University of Limerick) and Derek Hargitt (Independent)
 
 *UDGames 1.0: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource
 Language-Learning Games*
+
+## Licence
+
+The game's code and original assets are MIT (see [LICENSE](LICENSE)). Third-party content keeps its own licence:
+
+- `Content/StarterContent/`: Unreal Engine Starter Content, under the Unreal Engine EULA (for use with Unreal Engine).
+- `Content/UI/Fonts/`: Nunito, under the SIL Open Font License 1.1.
